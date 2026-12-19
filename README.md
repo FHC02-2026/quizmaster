@@ -1,5 +1,8 @@
 # Quizmaster
 
+
+Hallo geänderter Text
+
 Ein kleines Quiz für die Konsole: Das Programm stellt Fragen mit mehreren Antwortmöglichkeiten und zählt die richtigen Antworten.
 
 Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient dazu, den Umgang mit Git und GitHub zu üben: Fork, Clone, Branches, Commits, Issues und Pull Requests.
