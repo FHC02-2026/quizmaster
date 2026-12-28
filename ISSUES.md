@@ -123,3 +123,25 @@ Hinweis: Eine `HashMap<String, Integer>` eignet sich zum Zählen.
 - [ ] Jede Frage und jede Antwort selbst prüfen: Stimmt die richtige Antwort wirklich? Sind die falschen Antworten eindeutig falsch?
 - [ ] Die geprüften Fragen in `Main.createQuiz()` einbauen.
 - [ ] In der Pull-Request-Beschreibung dokumentieren: verwendeter Prompt, was die KI geliefert hat, was nachgebessert werden musste.
+
+---
+
+## 12. Tests für die Klasse Quiz ★
+**Typ:** test  
+**Labels:** enhancement, good first issue
+
+Für `Question` gibt es schon Tests (`src/test/java/QuestionTest.java`), für `Quiz` noch nicht.
+
+- [ ] Im Ordner `src/test/java` eine Testklasse `QuizTest` anlegen.
+- [ ] Testen: Ein neues Quiz hat 0 Fragen. Nach `addQuestion` ist die Anzahl 1. `getTitle()` liefert den Titel aus dem Konstruktor.
+- [ ] `./gradlew test` läuft grün.
+
+---
+
+## 13. Tests für Question ergänzen ★
+**Typ:** test  
+**Labels:** enhancement
+
+- [ ] In `QuestionTest` weitere Tests ergänzen, z. B. für `getText()`, für die Anzahl der Antworten und für `isCorrect` bei der letzten Antwort.
+- [ ] Einen Test von einer KI vorschlagen lassen, prüfen und erst dann übernehmen.
+- [ ] `./gradlew test` läuft grün.

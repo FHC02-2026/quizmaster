@@ -3,6 +3,18 @@ plugins {
     id 'application'
 }
 
+// Von hier lädt Gradle Bibliotheken wie JUnit herunter
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JUnit 5 für automatisierte Tests (nur für die Tests, nicht für das fertige Programm)
+    testImplementation platform('org.junit:junit-bom:5.14.1')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
 application {
     mainClass = 'Main'
 }
@@ -15,4 +27,12 @@ tasks.withType(JavaCompile).configureEach {
 // Damit die Eingabe auch bei "gradlew run" im Terminal funktioniert
 run {
     standardInput = System.in
+}
+
+// Tests mit JUnit 5 ausführen und jedes Ergebnis im Terminal anzeigen
+test {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'failed', 'skipped'
+    }
 }
